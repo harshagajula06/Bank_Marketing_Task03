@@ -5,7 +5,7 @@ from sklearn.metrics import accuracy_score, classification_report
 import matplotlib.pyplot as plt
 
 # Load dataset from bank_folder
-data = pd.read_csv("bank_folder/bank-full.csv", sep=';')
+data = pd.read_csv("bank-full.csv", sep=';')
 
 # Convert categorical columns to numeric using one-hot encoding
 data_encoded = pd.get_dummies(data, drop_first=True)
